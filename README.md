@@ -1,45 +1,68 @@
-# Sales  Dashboard 
+# Sales  Dashboard - Microsoft Excel
 An Interactive Sales Dashboard Project built using Microsoft Excel to analyce sales performance, monthly trends, top 5 products, regional sales ,profit analysis, and customer insights
 
-# Project Overview
+## Project Overview
 
-Developed an interactive Sales Performance Dashboard using Microsoft Excel to analyse business sales data and identify important sales trends.
+This project focuses on analysing sales performance using Microsoft Excel. An interactive dashboard was developed to track sales trends, product performance, regional performance, profitability and customer contributions.
 
-Tools Used
+The objective is to transform raw sales data into meaningful business insights that support better decision-making.
+
+## Tools & Technologies
 
 - Microsoft Excel
 - Pivot Tables
 - Pivot Charts
 - Excel Formulas
 - Data Cleaning
+- Data Visualization
 
-Key Analysis
+## Key Business Questions
 
-- Monthly sales trends
-- Top 6 performing products
-- Regional sales performance
-- Sales by category 
-- Channel Wise Sales
-- Sales growth by Month
+- How are sales performing month by month?
+- Which are the top 5 performing products?
+- Which regions generate the highest sales?
+- Which categories and sales channels perform best?
+- How is profit changing over time?
+- Who are the top contributing customers?
 
-Dashboard Features
+## Dashboard Features
 
-- KPI cards
-- Interactive charts
-- Sales and profit analysis
-- Product and customer insights
+- KPI cards for key business metrics
+- Monthly sales trend analysis
+- Top 5 products analysis
+- Sales by region
+- Sales by category
+- Sales by channel
+- Monthly profit trend
+- Top customer analysis
 
-Project Workflow
+## Project Workflow
 
-1. Data cleaning and preparation.
-2. Data analysis using Pivot Tables.
-3. Creating charts and visualizations.
-4. Designing an interactive dashboard.
+1. Imported and explored the raw sales dataset.
+2. Cleaned and prepared the data.
+3. Used Pivot Tables to summarize sales information.
+4. Created charts to visualize business performance.
+5. Designed an interactive dashboard.
+6. Analysed important sales and profitability trends.
 
-Dashboard Preview
+## Dashboard Preview
 
+Add your dashboard screenshot below.
 
+"Sales Dashboard" (images/Sales-Dashboard.png)
 
-Conclusion
+## Key Learnings
 
-This project demonstrates practical skills in Excel, data analysis, data visualization and dashboard development.
+- Improved practical Excel data analysis skills.
+- Learned to summarize large datasets using Pivot Tables.
+- Developed interactive dashboards and visual reports.
+- Improved understanding of sales and profitability analysis.
+
+## Project Files
+
+- Excel dashboard file (.xlsx)
+- Dashboard screenshot (.png)
+
+## Conclusion
+
+This project demonstrates practical knowledge of Microsoft Excel, data analysis, data visualization and dashboard development for business reporting.
