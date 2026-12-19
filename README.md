@@ -1,7 +1,7 @@
 # Sales  Dashboard 
 An Interactive Sales Dashboard Project built using Microsoft Excel to analyce sales performance, monthly trends, top 5 products, regional sales ,profit analysis, and customer insights
 
-##Project Overview
+# Project Overview
 
 Developed an interactive Sales Performance Dashboard using Microsoft Excel to analyse business sales data and identify important sales trends.
 
