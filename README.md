@@ -47,7 +47,7 @@ The objective is to transform raw sales data into meaningful business insights t
 
 ## Dashboard Preview
 
-"Sales Dashboard" ("C:\Users\vishn\OneDrive\Pictures\Screenshots\Screenshot 2026-12-17 130621.png")
+"Sales Dashboard" (C:\Users\vishn\OneDrive\Pictures\Screenshots)
 
 ## Key Learnings
 
@@ -59,7 +59,7 @@ The objective is to transform raw sales data into meaningful business insights t
 ## Project Files
 
 - Excel dashboard file (https://youtu.be/X6Z96vldLaI)
-- Dashboard screenshot ("C:\Users\vishn\OneDrive\Pictures\Screenshots\Screenshot 2026-12-17 130621.png")
+- Dashboard screenshot (C:\Users\vishn\OneDrive\Pictures\Screenshots)
 
 ## Conclusion
 
