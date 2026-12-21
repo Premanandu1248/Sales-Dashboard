@@ -58,7 +58,9 @@ Screen short Imagelink = "https://drive.google.com/file/d/1vaUt8Qh8OLlblxLl1KCAA
 ## Project Files
 
 - Excel dashboard file (https://youtu.be/X6Z96vldLaI)
-- Dashboard screenshot ![Sales Dashboard](https://drive.google.com)
 ## Conclusion
 
 This project demonstrates practical knowledge of Microsoft Excel, data analysis, data visualization and dashboard development for business reporting.
+
+Project Image;
+![image alt](https://github.com/Premanandu1248/Sales-Dashboard/blob/2007e726c99ba5a4b92badfc7073df675e3b8aee/Screenshot%202026-12-17%20130621.png)
