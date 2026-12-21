@@ -4,7 +4,6 @@ An Interactive Sales Dashboard Project built using Microsoft Excel to analyce sa
 ## Project Overview
 
 This project focuses on analysing sales performance using Microsoft Excel. An interactive dashboard was developed to track sales trends, product performance, regional performance, profitability and customer contributions.
-
 The objective is to transform raw sales data into meaningful business insights that support better decision-making.
 
 ## Tools & Technologies
