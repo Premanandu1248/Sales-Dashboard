@@ -47,7 +47,7 @@ The objective is to transform raw sales data into meaningful business insights t
 
 ## Dashboard Preview
 
-"Sales Dashboard" (![Project screenshot](screenshot.png))(C:\Users\vishn\OneDrive\Pictures\Screenshots)
+"Sales Dashboard" (https://github.com/Premanandu1248/Sales-Dashboard/blob/main/sales%20dashboard(very%20importent%20GITHUB).xlsx)
 
 ## Key Learnings
 
@@ -59,7 +59,7 @@ The objective is to transform raw sales data into meaningful business insights t
 ## Project Files
 
 - Excel dashboard file (https://youtu.be/X6Z96vldLaI)
-- Dashboard screenshot (C:\Users\vishn\OneDrive\Pictures\Screenshots)
+- Dashboard screenshot (https://github.com/Premanandu1248/Sales-Dashboard/blob/main/sales%20dashboard(very%20importent%20GITHUB).xlsx)
 
 ## Conclusion
 
