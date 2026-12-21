@@ -47,7 +47,7 @@ The objective is to transform raw sales data into meaningful business insights t
 
 ## Dashboard Preview
 
-![Project screenshot](screenshot.png)"https://drive.google.com/file/d/1vaUt8Qh8OLlblxLl1KCAAe4cjxTcHLjU/view?usp=drive_link"
+Screen short Imagelink = "https://drive.google.com/file/d/1vaUt8Qh8OLlblxLl1KCAAe4cjxTcHLjU/view?usp=drive_link"
 
 ## Key Learnings
 
