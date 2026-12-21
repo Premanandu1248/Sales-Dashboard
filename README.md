@@ -59,7 +59,7 @@ Screen short Imagelink = "https://drive.google.com/file/d/1vaUt8Qh8OLlblxLl1KCAA
 ## Project Files
 
 - Excel dashboard file (https://youtu.be/X6Z96vldLaI)
-- Dashboard screenshot (C:\Users\vishn\OneDrive\Desktop\Projects)
+- Dashboard screenshot ![Sales Dashboard]("https://drive.google.com/file/d/1vaUt8Qh8OLlblxLl1KCAAe4cjxTcHLjU/view?usp=drive_link")
 
 ## Conclusion
 
