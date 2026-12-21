@@ -59,8 +59,7 @@ Screen short Imagelink = "https://drive.google.com/file/d/1vaUt8Qh8OLlblxLl1KCAA
 ## Project Files
 
 - Excel dashboard file (https://youtu.be/X6Z96vldLaI)
-- Dashboard screenshot ![Sales Dashboard]("https://drive.google.com/file/d/1vaUt8Qh8OLlblxLl1KCAAe4cjxTcHLjU/view?usp=drive_link")
-
+- Dashboard screenshot ![Sales Dashboard](https://drive.google.com)
 ## Conclusion
 
 This project demonstrates practical knowledge of Microsoft Excel, data analysis, data visualization and dashboard development for business reporting.
